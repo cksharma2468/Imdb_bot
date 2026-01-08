@@ -10,7 +10,7 @@ async function getMovieInfo(query) {
   const params = {
     apikey: process.env.OMDB_API_KEY,
     t: query,        // exact-title search
-    type: 'movie',   // you can remove or change to support series
+  //  type: 'movie',   // you can remove or change to support series
   };
 
   const res = await axios.get(OMDB_BASE_URL, { params });
@@ -75,3 +75,4 @@ bot.on('message', async (msg) => {
     await bot.sendMessage(chatId, 'There was an error fetching the rating. Please try again later.');
   }
 });
+
